@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Dreams Academy · Formação para Cabeleireiras e Beleza",
-    "description": "Formação para cabeleireiras e profissionais de beleza: técnica certificada, do corte à coloração, e marketing para atrair clientes. +30 anos de salão.",
+    "description": "Formação para cabeleireiras com a Patrícia Melo: diagnóstico capilar, corte, colorimetria e brushing, online e presencial no Porto. +30 anos de salão.",
     "url": "https://dreamsacademy.pt",
     "locale": "pt_PT",
     "keywords": [
@@ -10,39 +10,33 @@
       "formação de cabeleireiro certificada",
       "curso de cabeleireiro online",
       "diagnóstico capilar",
-      "curso de coloração",
       "corte de cabelo",
       "brushing e ondas",
-      "marketing para cabeleireiros",
-      "marketing para profissionais de beleza",
-      "como conseguir clientes para o salão",
-      "posicionamento de marca na beleza",
-      "funil de vendas para beleza",
-      "negócio de beleza"
+      "curso de colorimetria",
+      "curso de corte de cabelo presencial",
+      "formação para cabeleireiras no Porto"
     ]
   },
   "nav": [
     {
-      "label": "Técnica",
+      "label": "Cursos",
       "href": "/tecnicadecabelos"
     },
     {
-      "label": "Marketing & Negócio",
-      "href": "/tmarketingenegocios"
+      "label": "Corte com estrutura",
+      "href": "/corte-com-estrutura"
     },
     {
-      "label": "Programa 90 dias",
-      "href": "/programa_dreams_academy"
+      "label": "Colorimetria",
+      "href": "/colorimetria"
     }
   ],
   "links": {
-    "programa": "/programa_dreams_academy",
-    "candidatura": "https://big-boos.vercel.app/formulario/programa-dreams-academy-g1nku",
     "checklist": "https://big-boos.vercel.app/formulario/checklist-zpu92",
     "instagram": "https://www.instagram.com/dreamsacademy.pt",
     "email": "mailto:dreams.beautyandbusiness@gmail.com?subject=Dreams%20Academy",
     "newsletter": "https://big-boos.vercel.app/formulario/assinante-de-email-gao64",
-    "avisar": "mailto:dreams.beautyandbusiness@gmail.com?subject=Quero%20ser%20avisada%20dos%20novos%20cursos%20t%C3%A9cnicos"
+    "avisar": "mailto:dreams.beautyandbusiness@gmail.com?subject=Quero%20ser%20avisada%20das%20pr%C3%B3ximas%20turmas"
   },
   "company": {
     "name": "Dreams Academy",
@@ -82,7 +76,7 @@
     "button": "Subscrever"
   },
   "footer": {
-    "tagline": "Técnica com direção. Marca com intenção.",
+    "tagline": "Formamos talento. Construímos referências.",
     "legal": [
       {
         "label": "Termos e Condições",
@@ -93,7 +87,7 @@
         "href": "/politica_de_privacidade"
       },
       {
-        "label": "Política de Reembolso",
+        "label": "Reembolso e Desistência",
         "href": "/politica_de_reembolso"
       },
       {
@@ -113,5 +107,9 @@
     "googleAdsLeadLabel": "",
     "metaPixelId": "",
     "clarityId": "ze9q3ybwaf"
+  },
+  "payment": {
+    "mbway": "911 730 793",
+    "iban": "PT50 3560 0001 9001 5205 6487 8"
   }
 }

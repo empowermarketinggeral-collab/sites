@@ -2,9 +2,9 @@
 import Base from '../layouts/Base.astro';
 import Button from './Button.astro';
 import SectionHead from './SectionHead.astro';
-import ProgramCta from './ProgramCta.astro';
+import LegacyCta from './LegacyCta.astro';
 
-// Página de um pilar (Técnica ou Marketing & Negócio): hero + produtos + "em breve" + Programa.
+// Página de cursos: hero + cursos + próximas turmas + bloco Legado.
 interface Product { type: string; name: string; hook: string; items: string[]; cta: { label: string; href: string } }
 interface Props {
   page: {
@@ -51,5 +51,5 @@ const { meta, hero, products, soon, tema } = Astro.props.page;
     </div>
   </section>
 
-  <ProgramCta />
+  <LegacyCta />
 </Base>

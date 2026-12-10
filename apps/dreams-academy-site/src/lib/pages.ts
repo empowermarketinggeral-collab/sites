@@ -1,8 +1,8 @@
 import { getCollection } from 'astro:content';
 import site from '../data/site.json';
 import tecnica from '../data/tecnica.json';
-import negocio from '../data/negocio.json';
-import programa from '../data/programa.json';
+import corte from '../data/cursos/corte-com-estrutura.json';
+import colorimetria from '../data/cursos/colorimetria.json';
 
 // Lista das páginas públicas, usada no sitemap.xml e no llms.txt.
 export interface PageInfo { path: string; title: string; description: string; priority: number; price?: string }
@@ -10,9 +10,9 @@ export interface PageInfo { path: string; title: string; description: string; pr
 export async function publicPages(): Promise<{ main: PageInfo[]; products: PageInfo[]; legal: PageInfo[] }> {
   const main: PageInfo[] = [
     { path: '/', title: site.meta.title, description: site.meta.description, priority: 1 },
-    { path: '/programa_dreams_academy', title: programa.meta.title, description: programa.meta.description, priority: 0.9 },
     { path: '/tecnicadecabelos', title: tecnica.meta.title, description: tecnica.meta.description, priority: 0.8 },
-    { path: '/tmarketingenegocios', title: negocio.meta.title, description: negocio.meta.description, priority: 0.8 },
+    { path: '/corte-com-estrutura', title: corte.meta.title, description: corte.meta.description, priority: 0.9, price: corte.offer.price },
+    { path: '/colorimetria', title: colorimetria.meta.title, description: colorimetria.meta.description, priority: 0.9, price: colorimetria.offer.price },
   ];
   const products = (await getCollection('produtos')).map((p) => ({
     path: `/${p.id}`, title: p.data.meta.title, description: p.data.meta.description, priority: 0.8, price: p.data.offer.price,

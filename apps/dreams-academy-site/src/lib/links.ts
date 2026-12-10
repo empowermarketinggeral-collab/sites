@@ -1,6 +1,6 @@
 import site from '../data/site.json';
 
-// Um href pode ser um URL ou o nome de um link em site.json (ex.: "programa", "checklist").
+// Um href pode ser um URL ou o nome de um link em site.json (ex.: "checklist", "instagram").
 export function href(value: string): string {
   return (site.links as Record<string, string>)[value] ?? value;
 }

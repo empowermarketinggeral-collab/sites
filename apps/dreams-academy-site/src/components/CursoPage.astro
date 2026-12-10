@@ -1,0 +1,155 @@
+---
+import Base from '../layouts/Base.astro';
+import Button from './Button.astro';
+import SectionHead from './SectionHead.astro';
+import Trainer from './Trainer.astro';
+import Faq from './Faq.astro';
+import { course, faqPage } from '../lib/schema';
+import site from '../data/site.json';
+
+// Página de um curso presencial (dados em src/data/cursos/*.json).
+// Reserva: sinal por MB Way ou transferência + comprovativo por e-mail. Sem Hotmart.
+interface Item { title: string; text: string }
+interface Props {
+  path: string;
+  c: {
+    meta: { title: string; description: string };
+    trainer: 'patricia' | 'beatriz';
+    startDate: string;
+    endDate: string;
+    hero: { eyebrow: string; title: string; subtitle?: string; text: string; highlights: string[] };
+    details: { label: string; value: string }[];
+    problem: { eyebrow: string; title: string; accent?: string; items: Item[]; question?: string };
+    modules: { eyebrow: string; title: string; items: Item[] };
+    offer: { price: string; deposit: string; balanceDue: string; includes: string[] };
+    faq: { q: string; a: string }[];
+  };
+}
+const { c, path } = Astro.props;
+const { hero, details, problem, modules, offer, faq } = c;
+const pay = site.payment;
+const pad = (i: number) => String(i + 1).padStart(2, '0');
+
+const subject = `Reserva · ${hero.title} · ${hero.highlights[0]}`;
+const body = [
+  'Olá Dreams Academy,',
+  '',
+  `Quero reservar o meu lugar no curso ${hero.title} (${hero.highlights[0]}).`,
+  `Envio em anexo o comprovativo do sinal de ${offer.deposit}.`,
+  '',
+  'Nome:',
+  'Telefone:',
+  'Pago por (MB Way ou transferência):',
+].join('\n');
+const reserveHref = `mailto:${site.company.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+const schema = [
+  {
+    ...course({ name: hero.title, description: c.meta.description, path, price: offer.price, instructor: site.trainers[c.trainer].name }),
+    hasCourseInstance: {
+      '@type': 'CourseInstance',
+      courseMode: 'onsite',
+      startDate: c.startDate,
+      endDate: c.endDate,
+      location: { '@type': 'Place', name: 'Dreams Studio', address: { '@type': 'PostalAddress', streetAddress: 'Rua de Cervantes 587', postalCode: '4050-187', addressLocality: 'Porto', addressCountry: 'PT' } },
+    },
+  },
+  faqPage(faq),
+];
+---
+<Base title={c.meta.title} description={c.meta.description} landing schema={schema}>
+  <section class="page-hero sales-hero">
+    <div class="hero-fabric" aria-hidden="true"></div>
+    <div class="wrap page-hero-inner">
+      <p class="eyebrow reveal">{hero.eyebrow}</p>
+      <h1 class="display page-title reveal">{hero.title}</h1>
+      {hero.subtitle && <p class="display hero-subtitle reveal">{hero.subtitle}</p>}
+      <p class="lead reveal">{hero.text}</p>
+      <ul class="chips reveal">{hero.highlights.map((h) => <li>{h}</li>)}</ul>
+      <div class="actions reveal"><Button href="#reserva" size="lg">Reservar o meu lugar</Button></div>
+    </div>
+  </section>
+
+  <section class="section section-light">
+    <div class="wrap">
+      <div class="cards">
+        {details.map((d) => (
+          <article class="card reveal">
+            <p class="badge">{d.label}</p>
+            <h3 class="card-title">{d.value}</h3>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <SectionHead eyebrow={problem.eyebrow} title={problem.title} accent={problem.accent} />
+      <div class="cards">
+        {problem.items.map((i) => (
+          <article class="card reveal">
+            <h3 class="card-title">{i.title}</h3>
+            <p>{i.text}</p>
+          </article>
+        ))}
+      </div>
+      {problem.question && <blockquote class="quote reveal">“{problem.question}”</blockquote>}
+    </div>
+  </section>
+
+  <Trainer id={c.trainer} />
+
+  <section class="section section-light">
+    <div class="wrap">
+      <SectionHead eyebrow={modules.eyebrow} title={modules.title} />
+      <ol class="modules">
+        {modules.items.map((m, i) => (
+          <li class="module reveal">
+            <span class="display step-n">{pad(i)}</span>
+            <div>
+              <h3 class="card-title">{m.title}</h3>
+              <p>{m.text}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="section offer-section" id="reserva">
+    <div class="wrap">
+      <SectionHead eyebrow="Inscrição" title="O teu lugar na turma." text="Lugares atribuídos pela ordem de confirmação." center />
+      <article class="offer reveal">
+        <p class="offer-badge">Investimento</p>
+        <p class="display offer-price">{offer.price}</p>
+        <p class="offer-note">Reserva com sinal de {offer.deposit} · Restante até {offer.balanceDue}</p>
+        <ul class="checks">{offer.includes.map((i) => <li>{i}</li>)}</ul>
+        <ol class="reserve-steps">
+          <li><strong>Paga o sinal de {offer.deposit}</strong> por MB Way para o <span class="nowrap">{pay.mbway}</span> ou por transferência para o IBAN <span class="nowrap">{pay.iban}</span>.</li>
+          <li><strong>Envia-nos o comprovativo</strong> com o teu nome e telefone. O botão abaixo abre o e-mail já preenchido.</li>
+          <li><strong>Recebes a confirmação</strong> da inscrição por e-mail.</li>
+        </ol>
+        <Button href={reserveHref} variant="navy" size="lg" track="agendamento">Enviar comprovativo e reservar</Button>
+        <p class="secure">Ao reservar aceitas a <a href="/politica_de_reembolso">Política de Reembolso e Desistência</a>.</p>
+      </article>
+    </div>
+  </section>
+
+  <Faq eyebrow="Perguntas frequentes" title="Antes de reservares" items={faq} />
+
+  <section class="section closing">
+    <div class="wrap narrow center">
+      <p class="eyebrow reveal">Dreams Academy</p>
+      <h2 class="display section-title reveal">Formamos talento.<br /><em class="accent">Construímos referências.</em></h2>
+      <p class="reveal"><Button href="#reserva" size="lg">Reservar o meu lugar</Button></p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .reserve-steps { text-align: left; margin: 0 0 1.6rem; padding-left: 1.2rem; display: grid; gap: .7rem; color: var(--ink); justify-self: stretch; }
+  .reserve-steps li { padding-left: .3rem; }
+  .nowrap { white-space: nowrap; font-weight: 600; }
+  .secure a { color: inherit; text-decoration: underline; }
+</style>

@@ -1,17 +1,17 @@
 {
   "meta": {
-    "title": "Cursos de Cabeleireiro: Técnica Profissional | Dreams Academy",
-    "description": "Cursos para cabeleireiras: diagnóstico capilar e brushing com ondas que duram. Aprende quando, porquê e como executar com segurança."
+    "title": "Cursos para Cabeleireiras: online e presencial | Dreams Academy",
+    "description": "Cursos para cabeleireiras com a Patrícia Melo: diagnóstico capilar, brushing com ondas que duram, corte com estrutura e colorimetria, presencial no Porto."
   },
   "hero": {
-    "eyebrow": "Pilar I · Formação técnica para cabeleireiras",
+    "eyebrow": "Cursos · Online e presencial",
     "title": "Técnica é decisão,",
     "accent": "não tentativa.",
     "text": "Aqui não aprendes só “como fazer”. Aprendes quando, porquê e como executar com segurança."
   },
   "products": {
-    "eyebrow": "Produtos disponíveis",
-    "title": "Cursos técnicos: escolhe por onde começar.",
+    "eyebrow": "Cursos disponíveis",
+    "title": "Começa no diagnóstico. Avança no salão.",
     "items": [
       {
         "type": "E-book",
@@ -28,7 +28,7 @@
         }
       },
       {
-        "type": "Masterclass",
+        "type": "Masterclass online",
         "name": "Ondas que Fidelizam",
         "hook": "Brushing bonito não fideliza. Resultado que dura, sim.",
         "items": [
@@ -40,15 +40,42 @@
           "label": "Quero dominar esta técnica",
           "href": "/ondas-que-fidelizam"
         }
+      },
+      {
+        "type": "Presencial · 1 e 2 fev 2027",
+        "name": "Corte com estrutura",
+        "hook": "Um corte sem estrutura depende do dia.",
+        "items": [
+          "Diagnóstico antes da tesoura",
+          "Divisões e linhas-guia",
+          "Inclui a Ondas que Fidelizam online"
+        ],
+        "cta": {
+          "label": "Ver o curso · 490€",
+          "href": "/corte-com-estrutura"
+        }
+      },
+      {
+        "type": "Presencial · abril 2027",
+        "name": "Colorimetria",
+        "hook": "Cor sem critério sai cara.",
+        "items": [
+          "Diagnóstico antes da cor",
+          "Fórmulas que consegues repetir",
+          "Inclui a Ondas que Fidelizam online"
+        ],
+        "cta": {
+          "label": "Ver o curso · 890€",
+          "href": "/colorimetria"
+        }
       }
     ]
   },
   "soon": {
-    "title": "Em breve",
+    "title": "Próximas turmas",
     "items": [
-      "Coloração avançada",
       "Corte com estrutura",
-      "Formação técnica completa"
+      "Colorimetria"
     ],
     "cta": {
       "label": "Quero ser avisada",

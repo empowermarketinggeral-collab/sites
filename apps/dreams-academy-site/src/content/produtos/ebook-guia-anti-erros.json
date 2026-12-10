@@ -4,7 +4,6 @@
     "description": "E-book de diagnóstico capilar para cabeleireiras: cortes, coloração e descoloração seguras, sinais de alerta e planos de tratamento. 27€, acesso imediato."
   },
   "trainer": "patricia",
-  "urgency": "Oferta limitada · Vagas restritas a este preço promocional",
   "hero": {
     "eyebrow": "E-book de diagnóstico capilar",
     "title": "Diagnóstico Capilar",
@@ -127,11 +126,9 @@
     ]
   },
   "offer": {
-    "eyebrow": "A oportunidade",
-    "badge": "★ Oferta especial de lançamento ★",
+    "eyebrow": "O investimento",
     "title": "A tua transformação.",
     "text": "Tudo o que precisas, num único investimento.",
-    "was": "120€",
     "price": "27€",
     "note": "Pagamento único • Acesso imediato",
     "includes": [
@@ -148,7 +145,7 @@
   "guarantee": {
     "title": "15 dias para aplicar.",
     "accent": "Risco zero.",
-    "text": "Se não transformares a tua técnica em 15 dias, devolvemos 100% do valor. Sem perguntas. Sem burocracia.",
+    "text": "Se não transformares a tua técnica em 15 dias, devolvemos 100% do valor.",
     "quote": "O nosso único interesse é a tua transformação profissional."
   },
   "faq": {
@@ -171,15 +168,16 @@
   },
   "final": {
     "title": "A tua próxima cliente merece o melhor de ti.",
-    "text": "Preço promocional por tempo limitado.",
+    "text": "Diagnóstico sempre em primeiro lugar.",
     "cta": {
       "label": "Quero o meu acesso por 27€",
       "href": "https://pay.hotmart.com/L101262732T?checkoutMode=10&bid=1774021934881"
     },
     "badges": [
-      "Garantia 15 dias",
-      "Comunidade exclusiva",
-      "Resultados em 72h"
-    ]
+      "Garantia de 15 dias",
+      "Pagamento único",
+      "Acesso imediato"
+    ],
+    "eyebrow": "Começa pelo diagnóstico"
   }
 }

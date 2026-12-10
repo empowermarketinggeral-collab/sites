@@ -119,7 +119,7 @@ const trackFor = (href: string) => (/^https?:\/\//.test(href) ? 'compra' : undef
   {bonuses && (
     <section class:list={['section', { 'section-light': !modules }]}>
       <div class="wrap">
-        <SectionHead eyebrow={bonuses.eyebrow} title={bonuses.title ?? 'Oferecido com o teu acesso.'} />
+        <SectionHead eyebrow={bonuses.eyebrow} title={bonuses.title ?? 'Incluído no teu acesso.'} />
         <div class="bonuses">
           {bonuses.items.map((b) => (
             <article class="bonus reveal">
@@ -156,7 +156,7 @@ const trackFor = (href: string) => (/^https?:\/\//.test(href) ? 'compra' : undef
       <SectionHead eyebrow={offer.eyebrow} title={offer.title} text={offer.text} center />
       <article class="offer reveal">
         {offer.badge && <p class="offer-badge">{offer.badge}</p>}
-        <p class="offer-was">Valor real: <s>{offer.was}</s></p>
+        {offer.was && <p class="offer-was">Valor real: <s>{offer.was}</s></p>}
         <p class="display offer-price">{offer.price}</p>
         <p class="offer-note">{offer.note}</p>
         <ul class="checks">{offer.includes.map((i) => <li>{i}</li>)}</ul>
@@ -180,7 +180,7 @@ const trackFor = (href: string) => (/^https?:\/\//.test(href) ? 'compra' : undef
   <section class="section section-light guarantee">
     <div class="wrap center">
       <p class="seal reveal" aria-hidden="true"><span class="display">15</span>dias</p>
-      <p class="eyebrow reveal">Garantia incondicional</p>
+      <p class="eyebrow reveal">Garantia de 15 dias</p>
       <h2 class="display section-title title-line reveal">{guarantee.title}<br /><em class="accent">{guarantee.accent}</em></h2>
       {guarantee.text && <p class="body-lg reveal" style="margin-inline:auto;max-width:44rem">{guarantee.text}</p>}
       <blockquote class="quote quote-dark reveal">“{guarantee.quote}”</blockquote>

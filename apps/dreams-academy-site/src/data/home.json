@@ -1,19 +1,19 @@
 {
   "hero": {
     "eyebrow": "Academia de formação para cabeleireiras",
-    "title": "Transforma o teu talento",
-    "accent": "em negócio.",
-    "text": "Não precisas de mais cursos genéricos. Precisas de direção: técnica, estratégia e clientes.",
-    "note": "Só para profissionais de beleza que querem viver tranquilamente do seu ofício.",
+    "title": "Transformamos anos de cadeira em método.",
+    "accent": "E método em liberdade.",
+    "text": "Mais de 30 anos de salão da Patrícia Melo, passados a método: diagnóstico, corte, cor e brushing que consegues repetir em cada cliente.",
+    "note": "Diagnóstico sempre em primeiro lugar.",
     "primaryCta": {
-      "label": "Quero entrar no Programa Dreams",
-      "href": "programa"
-    },
-    "secondaryCta": {
-      "label": "Conhecer outros produtos",
+      "label": "Ver cursos presenciais",
       "href": "#pilares"
     },
-    "tagline": "+30 anos no terreno · 90 dias de transformação"
+    "secondaryCta": {
+      "label": "Começar online",
+      "href": "/tecnicadecabelos"
+    },
+    "tagline": "+30 anos no terreno · Presencial no Dreams Studio, Porto"
   },
   "proof": [
     {
@@ -41,28 +41,27 @@
     "text": "E talvez seja por isso que sentes que estás sempre a começar do zero. Aqui, juntamos as duas peças que te faltam para que pares de recomeçar e comeces a crescer."
   },
   "pillars": {
-    "eyebrow": "Os dois pilares",
-    "title": "Os pilares de uma",
-    "accent": "transformação real.",
+    "eyebrow": "Cursos presenciais 2027",
+    "title": "No salão, com a Patrícia.",
+    "accent": "Turmas de 6 a 10.",
     "items": [
       {
         "number": "I",
-        "title": "Técnica Profissional",
-        "text": "Dominar a técnica não é só fazer. É saber diagnosticar, decidir e executar com consistência sessão após sessão, cliente após cliente.",
+        "title": "Corte com estrutura",
+        "text": "1 e 2 de fevereiro de 2027. Ler o cabelo e a cliente antes da tesoura e construir um corte que se repete e cresce bem. 490€.",
         "cta": {
-          "label": "Quero dominar a técnica",
-          "href": "/tecnicadecabelos"
+          "label": "Ver o curso",
+          "href": "/corte-com-estrutura"
         }
       },
       {
         "number": "II",
-        "title": "Marketing & Negócio",
-        "text": "Ter talento não chega. Se não vendes, não tens negócio. Posicionamento, atração e estrutura de vendas para uma marca que se sustenta.",
+        "title": "Colorimetria",
+        "text": "12, 13, 19 e 20 de abril de 2027. A masterclass assinatura: entender a cor antes de a misturar e chegar ao tom prometido. 890€.",
         "cta": {
-          "label": "Quero construir a minha marca",
-          "href": "/tmarketingenegocios"
-        },
-        "tema": "negocio"
+          "label": "Ver o curso",
+          "href": "/colorimetria"
+        }
       }
     ]
   },
@@ -84,6 +83,15 @@
     "cta": {
       "label": "Quero trabalhar com segurança",
       "href": "checklist"
+    }
+  },
+  "legacy": {
+    "eyebrow": "2027 · O ano do Legado",
+    "title": "Ensinar é a forma mais alta de mestria.",
+    "text": "Os anos de terreno são a matéria-prima. O método é o que fica. Os dois cursos presenciais incluem a masterclass online Ondas que Fidelizam e um módulo de preço e posicionamento com a Beatriz Melo.",
+    "cta": {
+      "label": "Reservar lugar no Corte com estrutura",
+      "href": "/corte-com-estrutura"
     }
   }
 }

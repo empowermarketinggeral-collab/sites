@@ -1,12 +1,11 @@
 {
   "meta": {
     "title": "Masterclass de Brushing e Ondas Duradouras | Dreams Academy",
-    "description": "Técnica de escova com memória: ondas que duram até 72 horas e clientes que voltam. Masterclass online para cabeleireiras, com certificado. Desde 57€."
+    "description": "Técnica de escova com memória: ondas que duram até 72 horas e clientes que voltam. Masterclass online para cabeleireiras, com certificado. 95€."
   },
   "trainer": "patricia",
-  "urgency": "Inscrições abertas • Apenas 50 vagas • Próxima turma só em 3 meses",
   "hero": {
-    "eyebrow": "Masterclass de brushing • Edição limitada",
+    "eyebrow": "Masterclass online de brushing",
     "title": "Ondas que Fidelizam",
     "subtitle": "Técnica de Escova com Memória.",
     "text": "O método que transforma brushings temporários em resultados de até 72 horas e converte clientes ocasionais em agendamentos recorrentes.",
@@ -19,7 +18,7 @@
       "label": "Quero dominar esta técnica",
       "href": "#oferta"
     },
-    "note": "+500 profissionais impactadas"
+    "note": "+500 profissionais impactadas · Incluída nos cursos presenciais Corte com estrutura e Colorimetria"
   },
   "problem": {
     "eyebrow": "Diagnóstico",
@@ -112,7 +111,7 @@
     ]
   },
   "bonuses": {
-    "eyebrow": "Bónus exclusivos",
+    "eyebrow": "Incluído no teu acesso",
     "items": [
       {
         "label": "Bónus 01",
@@ -121,7 +120,7 @@
       },
       {
         "label": "Bónus 02",
-        "title": "Checklist 7 Alertas Invisíveis",
+        "title": "Checklist 7 Erros Invisíveis",
         "text": "Os erros que sabotam o resultado e como evitá-los."
       },
       {
@@ -156,42 +155,22 @@
     ]
   },
   "offer": {
-    "eyebrow": "A oportunidade",
-    "badge": "★ Oferta Early Bird • Primeiras 20 vagas ★",
+    "eyebrow": "O investimento",
     "title": "Investimento que se paga numa cliente.",
-    "was": "190€",
-    "price": "57€",
+    "price": "95€",
     "note": "Pagamento único • Acesso imediato",
     "includes": [
       "Masterclass",
       "Bónus: Guia Técnico em PDF",
-      "Bónus: Checklist 7 Alertas Invisíveis",
+      "Bónus: Checklist 7 Erros Invisíveis",
       "Bónus: aula extra cabelos finos/grossos",
       "Acesso à plataforma por 12 meses",
       "Certificado Dreams Academy"
     ],
     "cta": {
-      "label": "Garantir a minha vaga agora",
+      "label": "Quero o meu acesso",
       "href": "https://pay.hotmart.com/W102483616K?checkoutMode=10&bid=1774022012087"
-    },
-    "tiers": [
-      {
-        "label": "Early Bird",
-        "price": "57€",
-        "note": "20 vagas",
-        "active": true
-      },
-      {
-        "label": "Padrão",
-        "price": "95€",
-        "note": "20 vagas"
-      },
-      {
-        "label": "Late",
-        "price": "190€",
-        "note": "10 vagas"
-      }
-    ]
+    }
   },
   "guarantee": {
     "title": "15 dias para aplicar.",
@@ -235,15 +214,16 @@
   },
   "final": {
     "title": "A tua próxima cliente fiel começa hoje.",
-    "text": "50 vagas limitadas. Próxima turma só dentro de 3 meses. A decisão é tua.",
+    "text": "Também está incluída nos cursos presenciais Corte com estrutura e Colorimetria, no Dreams Studio.",
     "cta": {
-      "label": "Garantir a minha vaga agora",
+      "label": "Quero o meu acesso por 95€",
       "href": "https://pay.hotmart.com/W102483616K?checkoutMode=10&bid=1774022012087"
     },
     "badges": [
-      "Garantia 15 dias",
-      "Comunidade exclusiva",
-      "Resultados em 72h"
-    ]
+      "Garantia de 15 dias",
+      "Acesso por 12 meses",
+      "Certificado Dreams Academy"
+    ],
+    "eyebrow": "Diagnóstico sempre em primeiro lugar"
   }
 }

@@ -57,7 +57,7 @@ const produtos = defineCollection({
       badge: z.string().optional(),
       title: z.string(),
       text: z.string().optional(),
-      was: z.string(),
+      was: z.string().optional(),
       price: z.string(),
       note: z.string(),
       includes: z.array(z.string()),

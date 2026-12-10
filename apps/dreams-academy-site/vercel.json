@@ -46,5 +46,32 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/programa_dreams_academy",
+      "destination": "/tecnicadecabelos",
+      "permanent": false
+    },
+    {
+      "source": "/tmarketingenegocios",
+      "destination": "/tecnicadecabelos",
+      "permanent": false
+    },
+    {
+      "source": "/invisivelaoinesquecivel",
+      "destination": "/tecnicadecabelos",
+      "permanent": false
+    },
+    {
+      "source": "/clickaocompromisso",
+      "destination": "/tecnicadecabelos",
+      "permanent": false
+    },
+    {
+      "source": "/fluxoestretategico",
+      "destination": "/tecnicadecabelos",
+      "permanent": false
+    }
   ]
 }

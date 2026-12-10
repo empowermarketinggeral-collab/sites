@@ -1,7 +1,6 @@
 import type { APIRoute } from 'astro';
 import { absolute, publicPages } from '../lib/pages';
 import site from '../data/site.json';
-import programa from '../data/programa.json';
 
 // Resumo do site para assistentes de IA (ChatGPT, Claude, Perplexity…), no formato llms.txt.
 // É gerado a partir dos mesmos ficheiros de conteúdo, por isso fica sempre atualizado.
@@ -14,7 +13,7 @@ export const GET: APIRoute = async () => {
 
 > ${site.meta.description}
 
-A Dreams Academy é uma academia portuguesa de formação para cabeleireiras e profissionais de beleza. Junta dois pilares: técnica profissional (diagnóstico capilar, corte, coloração, brushing) e marketing e negócio (posicionamento, redes sociais, funis de vendas). Os produtos digitais são vendidos e entregues pela Hotmart, com garantia de 15 dias. O Programa Dreams Academy (90 dias, com acompanhamento) tem entrada por candidatura.
+A Dreams Academy é uma academia portuguesa de formação para cabeleireiras e profissionais de beleza. Promessa: \"Transformamos anos de cadeira em método. E método em liberdade.\" Frase técnica: \"Diagnóstico sempre em primeiro lugar.\" Online: e-book Guia Anti-Erros (diagnóstico capilar, 27€) e masterclass Ondas que Fidelizam (95€), vendidos pela Hotmart com garantia de 15 dias. Presencial no Dreams Studio (Rua de Cervantes 587, 4050-187 Porto), em turmas de 6 a 10: Corte com estrutura (1 e 2 de fevereiro de 2027, 490€) e Colorimetria (12, 13, 19 e 20 de abril de 2027, 890€), ambos com módulo de preço e posicionamento e acesso à Ondas que Fidelizam. Reserva com sinal por MB Way ou transferência.
 
 ## Formadoras
 
@@ -24,10 +23,6 @@ A Dreams Academy é uma academia portuguesa de formação para cabeleireiras e p
 ## Páginas principais
 
 ${main.map(line).join('\n')}
-
-## Programa Dreams Academy — o que inclui
-
-${programa.includes.groups.map((g) => `- ${g.title}: ${g.items.join('; ')}`).join('\n')}
 
 ## Cursos e produtos
 
