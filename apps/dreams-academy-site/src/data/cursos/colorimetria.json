@@ -11,22 +11,48 @@
     "title": "Colorimetria",
     "subtitle": "Diagnóstico sempre em primeiro lugar.",
     "text": "Quatro dias com a Patrícia Melo para entenderes a cor antes de a misturares: ler o cabelo, escolher a fórmula com critério e chegar ao tom que prometeste à cliente.",
-    "highlights": ["12, 13, 19 e 20 de abril de 2027", "9h às 13h · 14h às 18h", "6 a 10 profissionais"]
+    "highlights": [
+      "12, 13, 19 e 20 de abril de 2027",
+      "9h às 13h · 14h às 18h",
+      "6 a 10 profissionais",
+      "Certificado Dreams Academy"
+    ]
   },
   "details": [
-    { "label": "Datas", "value": "Segunda 12 e terça 13, segunda 19 e terça 20 de abril de 2027" },
-    { "label": "Horário", "value": "9h às 13h e 14h às 18h" },
-    { "label": "Local", "value": "Dreams Studio · Rua de Cervantes 587, 4050-187 Porto" },
-    { "label": "Turma", "value": "6 a 10 profissionais" }
+    {
+      "label": "Datas",
+      "value": "Segunda 12 e terça 13, segunda 19 e terça 20 de abril de 2027"
+    },
+    {
+      "label": "Horário",
+      "value": "9h às 13h e 14h às 18h"
+    },
+    {
+      "label": "Local",
+      "value": "Dreams Studio · Rua de Cervantes 587, 4050-187 Porto"
+    },
+    {
+      "label": "Turma",
+      "value": "6 a 10 profissionais"
+    }
   ],
   "problem": {
     "eyebrow": "Porque é que este curso existe",
     "title": "Cor sem critério",
     "accent": "sai cara.",
     "items": [
-      { "title": "Tons que saem diferentes", "text": "A cliente pediu um tom e saiu outro. E tu nem sempre sabes explicar porquê." },
-      { "title": "Correções que comem a margem", "text": "Refazer uma cor custa produto, tempo e, muitas vezes, a própria cliente." },
-      { "title": "Fórmulas a olho", "text": "Sem registo nem critério, não consegues repetir o resultado que a cliente adorou." }
+      {
+        "title": "Tons que saem diferentes",
+        "text": "A cliente pediu um tom e saiu outro. E tu nem sempre sabes explicar porquê."
+      },
+      {
+        "title": "Correções que comem a margem",
+        "text": "Refazer uma cor custa produto, tempo e, muitas vezes, a própria cliente."
+      },
+      {
+        "title": "Fórmulas a olho",
+        "text": "Sem registo nem critério, não consegues repetir o resultado que a cliente adorou."
+      }
     ],
     "question": "Quantas vezes refizeste uma cor este ano?"
   },
@@ -34,12 +60,30 @@
     "eyebrow": "O que vais trabalhar",
     "title": "Quatro dias, da teoria à cadeira.",
     "items": [
-      { "title": "Diagnóstico antes da cor", "text": "Altura de tom natural, percentagem de brancos, histórico químico, porosidade e estado da fibra." },
-      { "title": "Teoria da cor aplicada", "text": "Círculo cromático, alturas de tom, reflexos e neutralização, explicados para a cadeira e não para o exame." },
-      { "title": "Fundo de clareamento", "text": "O que aparece quando clareias e como o controlar." },
-      { "title": "Oxidantes e fórmulas", "text": "Escolher o volume certo, pesar e registar cada fórmula para a conseguires repetir." },
-      { "title": "Brancos e correção de cor", "text": "Cobrir, suavizar ou corrigir, com critério e sem surpresas." },
-      { "title": "Preço e posicionamento, com a Beatriz Melo", "text": "Como cobrar um serviço de cor que inclui diagnóstico e como o explicar à cliente." }
+      {
+        "title": "Diagnóstico antes da cor",
+        "text": "Altura de tom natural, percentagem de brancos, histórico químico, porosidade e estado da fibra."
+      },
+      {
+        "title": "Teoria da cor aplicada",
+        "text": "Círculo cromático, alturas de tom, reflexos e neutralização, explicados para a cadeira e não para o exame."
+      },
+      {
+        "title": "Fundo de clareamento",
+        "text": "O que aparece quando clareias e como o controlar."
+      },
+      {
+        "title": "Oxidantes e fórmulas",
+        "text": "Escolher o volume certo, pesar e registar cada fórmula para a conseguires repetir."
+      },
+      {
+        "title": "Brancos e correção de cor",
+        "text": "Cobrir, suavizar ou corrigir, com critério e sem surpresas."
+      },
+      {
+        "title": "Preço e posicionamento, com a Beatriz Melo",
+        "text": "Como cobrar um serviço de cor que inclui diagnóstico e como o explicar à cliente."
+      }
     ]
   },
   "offer": {
@@ -49,16 +93,35 @@
     "includes": [
       "4 dias presenciais com a Patrícia Melo (32 horas)",
       "Módulo de preço e posicionamento com a Beatriz Melo",
+      "Certificado Dreams Academy",
       "Turma pequena, de 6 a 10 profissionais",
       "Acesso à masterclass online Ondas que Fidelizam"
     ]
   },
   "faq": [
-    { "q": "Para quem é este curso?", "a": "Para profissionais de cabeleireiro que fazem cor e querem resultados previsíveis: perceber o cabelo antes de misturar e conseguir repetir a fórmula certa." },
-    { "q": "Os quatro dias são seguidos?", "a": "Não. São duas semanas seguidas: segunda 12 e terça 13, e segunda 19 e terça 20 de abril. Pelo meio tens uma semana para aplicar no teu salão." },
-    { "q": "Como reservo o meu lugar?", "a": "Pagas o sinal de 250€ por MB Way ou transferência e envias-nos o comprovativo com o teu nome e telefone. Confirmamos a inscrição por e-mail. Os lugares são atribuídos pela ordem de confirmação." },
-    { "q": "Quando pago o restante?", "a": "Os 640€ em falta pagam-se até 5 de abril de 2027, uma semana antes do curso, por MB Way ou transferência." },
-    { "q": "E se depois não puder ir?", "a": "Avisando com 15 dias ou mais, devolvemos tudo o que pagaste. Com menos tempo, o sinal fica retido, mas podes passar o lugar a outra profissional ou para a turma seguinte. As regras completas estão na Política de Reembolso e Desistência." },
-    { "q": "O que é a Ondas que Fidelizam?", "a": "É a masterclass online de brushing da Patrícia, com a técnica de escova com memória. Está incluída no curso e recebes o acesso depois do pagamento total." }
+    {
+      "q": "Para quem é este curso?",
+      "a": "Para profissionais de cabeleireiro que fazem cor e querem resultados previsíveis: perceber o cabelo antes de misturar e conseguir repetir a fórmula certa."
+    },
+    {
+      "q": "Os quatro dias são seguidos?",
+      "a": "Não. São duas semanas seguidas: segunda 12 e terça 13, e segunda 19 e terça 20 de abril. Pelo meio tens uma semana para aplicar no teu salão."
+    },
+    {
+      "q": "Como reservo o meu lugar?",
+      "a": "Pagas o sinal de 250€ por MB Way ou transferência e envias-nos o comprovativo com o teu nome e telefone. Confirmamos a inscrição por e-mail. Os lugares são atribuídos pela ordem de confirmação."
+    },
+    {
+      "q": "Quando pago o restante?",
+      "a": "Os 640€ em falta pagam-se até 5 de abril de 2027, uma semana antes do curso, por MB Way ou transferência."
+    },
+    {
+      "q": "E se depois não puder ir?",
+      "a": "Avisando com 15 dias ou mais, devolvemos tudo o que pagaste. Com menos tempo, o sinal fica retido, mas podes passar o lugar a outra profissional ou para a turma seguinte. As regras completas estão na Política de Reembolso e Desistência."
+    },
+    {
+      "q": "O que é a Ondas que Fidelizam?",
+      "a": "É a masterclass online de brushing da Patrícia, com a técnica de escova com memória. Está incluída no curso e recebes o acesso depois do pagamento total."
+    }
   ]
 }

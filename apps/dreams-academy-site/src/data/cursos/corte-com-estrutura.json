@@ -11,22 +11,48 @@
     "title": "Corte com estrutura",
     "subtitle": "Diagnóstico sempre em primeiro lugar.",
     "text": "Dois dias com a Patrícia Melo para cortares com método: ler o cabelo e a cliente antes da tesoura, construir a forma com divisões e linhas que se repetem, e entregar um corte que cresce bem.",
-    "highlights": ["1 e 2 de fevereiro de 2027", "9h às 13h · 14h às 18h", "6 a 10 profissionais"]
+    "highlights": [
+      "1 e 2 de fevereiro de 2027",
+      "9h às 13h · 14h às 18h",
+      "6 a 10 profissionais",
+      "Certificado Dreams Academy"
+    ]
   },
   "details": [
-    { "label": "Datas", "value": "Segunda 1 e terça 2 de fevereiro de 2027" },
-    { "label": "Horário", "value": "9h às 13h e 14h às 18h" },
-    { "label": "Local", "value": "Dreams Studio · Rua de Cervantes 587, 4050-187 Porto" },
-    { "label": "Turma", "value": "6 a 10 profissionais" }
+    {
+      "label": "Datas",
+      "value": "Segunda 1 e terça 2 de fevereiro de 2027"
+    },
+    {
+      "label": "Horário",
+      "value": "9h às 13h e 14h às 18h"
+    },
+    {
+      "label": "Local",
+      "value": "Dreams Studio · Rua de Cervantes 587, 4050-187 Porto"
+    },
+    {
+      "label": "Turma",
+      "value": "6 a 10 profissionais"
+    }
   ],
   "problem": {
     "eyebrow": "Porque é que este curso existe",
     "title": "Um corte sem estrutura",
     "accent": "depende do dia.",
     "items": [
-      { "title": "Resultados que mudam", "text": "Sem método, o corte muda de cliente para cliente. E a tua confiança muda com ele." },
-      { "title": "Formas que não crescem bem", "text": "Um corte bonito à saída que perde a forma em três semanas não traz a cliente de volta." },
-      { "title": "Medo de pedidos novos", "text": "Sem estrutura, cada pedido diferente é um risco. E acabas a dizer que sim só ao que já sabes fazer." }
+      {
+        "title": "Resultados que mudam",
+        "text": "Sem método, o corte muda de cliente para cliente. E a tua confiança muda com ele."
+      },
+      {
+        "title": "Formas que não crescem bem",
+        "text": "Um corte bonito à saída que perde a forma em três semanas não traz a cliente de volta."
+      },
+      {
+        "title": "Medo de pedidos novos",
+        "text": "Sem estrutura, cada pedido diferente é um risco. E acabas a dizer que sim só ao que já sabes fazer."
+      }
     ],
     "question": "Quantas clientes deixaram de voltar por um corte que não aguentou?"
   },
@@ -34,12 +60,30 @@
     "eyebrow": "O que vais trabalhar",
     "title": "Dois dias, do diagnóstico ao preço.",
     "items": [
-      { "title": "Diagnóstico antes da tesoura", "text": "Textura, densidade, remoinhos, linha de crescimento, formato do rosto e a rotina da cliente." },
-      { "title": "Divisões e linhas-guia", "text": "Como dividir o cabelo e escolher a guia certa para a forma se repetir sempre igual." },
-      { "title": "Elevação, ângulo e tensão", "text": "O que muda no resultado quando mudas cada um, e como o controlar." },
-      { "title": "Corte adaptado a cada cliente", "text": "Ajustar a forma ao cabelo e ao rosto, em vez de repetir o mesmo corte em todas." },
-      { "title": "Finalização e verificação", "text": "Confirmar o equilíbrio do corte e explicar à cliente como o manter." },
-      { "title": "Preço e posicionamento, com a Beatriz Melo", "text": "Quanto cobrar por um corte com diagnóstico e como apresentar o valor à cliente." }
+      {
+        "title": "Diagnóstico antes da tesoura",
+        "text": "Textura, densidade, remoinhos, linha de crescimento, formato do rosto e a rotina da cliente."
+      },
+      {
+        "title": "Divisões e linhas-guia",
+        "text": "Como dividir o cabelo e escolher a guia certa para a forma se repetir sempre igual."
+      },
+      {
+        "title": "Elevação, ângulo e tensão",
+        "text": "O que muda no resultado quando mudas cada um, e como o controlar."
+      },
+      {
+        "title": "Corte adaptado a cada cliente",
+        "text": "Ajustar a forma ao cabelo e ao rosto, em vez de repetir o mesmo corte em todas."
+      },
+      {
+        "title": "Finalização e verificação",
+        "text": "Confirmar o equilíbrio do corte e explicar à cliente como o manter."
+      },
+      {
+        "title": "Preço e posicionamento, com a Beatriz Melo",
+        "text": "Quanto cobrar por um corte com diagnóstico e como apresentar o valor à cliente."
+      }
     ]
   },
   "offer": {
@@ -49,15 +93,31 @@
     "includes": [
       "2 dias presenciais com a Patrícia Melo (16 horas)",
       "Módulo de preço e posicionamento com a Beatriz Melo",
+      "Certificado Dreams Academy",
       "Turma pequena, de 6 a 10 profissionais",
       "Acesso à masterclass online Ondas que Fidelizam"
     ]
   },
   "faq": [
-    { "q": "Para quem é este curso?", "a": "Para profissionais de cabeleireiro que querem cortar com método e consistência: perceber o cabelo antes de cortar e conseguir repetir o resultado em cada cliente." },
-    { "q": "Como reservo o meu lugar?", "a": "Pagas o sinal de 150€ por MB Way ou transferência e envias-nos o comprovativo com o teu nome e telefone. Confirmamos a inscrição por e-mail. Os lugares são atribuídos pela ordem de confirmação." },
-    { "q": "Quando pago o restante?", "a": "Os 340€ em falta pagam-se até 25 de janeiro de 2027, uma semana antes do curso, por MB Way ou transferência." },
-    { "q": "E se depois não puder ir?", "a": "Avisando com 15 dias ou mais, devolvemos tudo o que pagaste. Com menos tempo, o sinal fica retido, mas podes passar o lugar a outra profissional ou para a turma seguinte. As regras completas estão na Política de Reembolso e Desistência." },
-    { "q": "O que é a Ondas que Fidelizam?", "a": "É a masterclass online de brushing da Patrícia, com a técnica de escova com memória. Está incluída no curso e recebes o acesso depois do pagamento total." }
+    {
+      "q": "Para quem é este curso?",
+      "a": "Para profissionais de cabeleireiro que querem cortar com método e consistência: perceber o cabelo antes de cortar e conseguir repetir o resultado em cada cliente."
+    },
+    {
+      "q": "Como reservo o meu lugar?",
+      "a": "Pagas o sinal de 150€ por MB Way ou transferência e envias-nos o comprovativo com o teu nome e telefone. Confirmamos a inscrição por e-mail. Os lugares são atribuídos pela ordem de confirmação."
+    },
+    {
+      "q": "Quando pago o restante?",
+      "a": "Os 340€ em falta pagam-se até 25 de janeiro de 2027, uma semana antes do curso, por MB Way ou transferência."
+    },
+    {
+      "q": "E se depois não puder ir?",
+      "a": "Avisando com 15 dias ou mais, devolvemos tudo o que pagaste. Com menos tempo, o sinal fica retido, mas podes passar o lugar a outra profissional ou para a turma seguinte. As regras completas estão na Política de Reembolso e Desistência."
+    },
+    {
+      "q": "O que é a Ondas que Fidelizam?",
+      "a": "É a masterclass online de brushing da Patrícia, com a técnica de escova com memória. Está incluída no curso e recebes o acesso depois do pagamento total."
+    }
   ]
 }
