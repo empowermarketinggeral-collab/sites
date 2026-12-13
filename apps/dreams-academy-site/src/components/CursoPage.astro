@@ -4,6 +4,7 @@ import Button from './Button.astro';
 import SectionHead from './SectionHead.astro';
 import Trainer from './Trainer.astro';
 import Faq from './Faq.astro';
+import StickyCta from './StickyCta.astro';
 import { course, faqPage } from '../lib/schema';
 import site from '../data/site.json';
 
@@ -70,20 +71,20 @@ const schema = [
     </div>
   </section>
 
-  <section class="section section-light">
+  <section class="facts-band">
     <div class="wrap">
-      <div class="cards">
+      <dl class="facts">
         {details.map((d) => (
-          <article class="card reveal">
-            <p class="badge">{d.label}</p>
-            <h3 class="card-title">{d.value}</h3>
-          </article>
+          <div class={d.label === 'Local' ? 'fact fact-wide' : 'fact'}>
+            <dt>{d.label}</dt>
+            <dd>{d.value}</dd>
+          </div>
         ))}
-      </div>
+      </dl>
     </div>
   </section>
 
-  <section class="section">
+  <section class="section section-light">
     <div class="wrap">
       <SectionHead eyebrow={problem.eyebrow} title={problem.title} accent={problem.accent} />
       <div class="cards">
@@ -94,7 +95,7 @@ const schema = [
           </article>
         ))}
       </div>
-      {problem.question && <blockquote class="quote reveal">“{problem.question}”</blockquote>}
+      {problem.question && <blockquote class="quote quote-dark reveal">“{problem.question}”</blockquote>}
     </div>
   </section>
 
@@ -126,7 +127,11 @@ const schema = [
         <p class="offer-note">Reserva com sinal de {offer.deposit} · Restante até {offer.balanceDue}</p>
         <ul class="checks">{offer.includes.map((i) => <li>{i}</li>)}</ul>
         <ol class="reserve-steps">
-          <li><strong>Paga o sinal de {offer.deposit}</strong> por MB Way para o <span class="nowrap">{pay.mbway}</span> ou por transferência para o IBAN <span class="nowrap">{pay.iban}</span>.</li>
+          <li>
+            <strong>Paga o sinal de {offer.deposit}</strong> por MB Way ou transferência.
+            <span class="pay-row"><span class="pay-label">MB Way</span><span class="pay-value">{pay.mbway}</span><button type="button" class="copy-btn" data-copy={pay.mbway.replace(/\s/g, '')}>Copiar</button></span>
+            <span class="pay-row"><span class="pay-label">IBAN</span><span class="pay-value">{pay.iban}</span><button type="button" class="copy-btn" data-copy={pay.iban.replace(/\s/g, '')}>Copiar</button></span>
+          </li>
           <li><strong>Envia-nos o comprovativo</strong> com o teu nome e telefone. O botão abaixo abre o e-mail já preenchido.</li>
           <li><strong>Recebes a confirmação</strong> da inscrição por e-mail.</li>
         </ol>
@@ -145,11 +150,33 @@ const schema = [
       <p class="reveal"><Button href="#reserva" size="lg">Reservar o meu lugar</Button></p>
     </div>
   </section>
+  <StickyCta href="#reserva" price={offer.price} note={`sinal ${offer.deposit}`} label="Reservar lugar" />
 </Base>
 
+<script>
+  document.querySelectorAll<HTMLButtonElement>('.copy-btn').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(btn.dataset.copy || ''); btn.textContent = 'Copiado'; }
+      catch { btn.textContent = 'Copia à mão'; }
+      setTimeout(() => { btn.textContent = 'Copiar'; }, 2000);
+    });
+  });
+</script>
+
 <style>
-  .reserve-steps { text-align: left; margin: 0 0 1.6rem; padding-left: 1.2rem; display: grid; gap: .7rem; color: var(--ink); justify-self: stretch; }
+  .facts-band { background: var(--navy-deep); border-bottom: 1px solid rgba(184, 154, 88, .25); padding: 1.6rem 0; }
+  .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem 2rem; margin: 0; }
+  .fact dt { font-size: .78rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); margin-bottom: .3rem; }
+  .fact dd { margin: 0; font-family: var(--font-display); font-size: 1.1rem; line-height: 1.35; color: var(--ivory); }
+  .reserve-steps { text-align: left; margin: 0 0 1.6rem; padding-left: 1.2rem; display: grid; gap: .9rem; color: var(--ink); justify-self: stretch; }
   .reserve-steps li { padding-left: .3rem; }
-  .nowrap { white-space: nowrap; font-weight: 600; }
-  .secure a { color: inherit; text-decoration: underline; }
+  .pay-row { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .6rem; margin-top: .6rem; padding: .6rem .8rem; border: 1px solid rgba(6, 29, 79, .15); border-radius: 10px; background: #fff; }
+  .pay-label { font-size: .75rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-deep); min-width: 4.2rem; }
+  .pay-value { font-weight: 600; flex: 1 1 auto; word-break: break-all; }
+  .copy-btn { min-height: 44px; padding: 0 1rem; border-radius: 999px; border: 1px solid var(--navy); background: transparent; color: var(--navy); font: 600 .75rem var(--font-sans); letter-spacing: .1em; text-transform: uppercase; cursor: pointer; }
+  .secure a { color: inherit; text-decoration: underline; display: inline-block; padding: .4rem 0; }
+  @media (max-width: 900px) {
+    .facts { grid-template-columns: 1fr 1fr; }
+    .fact-wide { grid-column: 1 / -1; }
+  }
 </style>

@@ -388,6 +388,50 @@ a:focus-visible, .btn:focus-visible, button:focus-visible { outline: 2px solid v
   .actions .btn, .program-cta .btn, .closing .btn { width: 100%; }
   .hero-mirror { width: 160px; }
 }
+.sticky-cta { display: none; }
+@media (max-width: 900px) {
+  .sticky-cta {
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
+    padding: .65rem var(--gutter) calc(.65rem + env(safe-area-inset-bottom));
+    background: rgba(3, 19, 58, .96); backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(184, 154, 88, .35); color: var(--ivory); text-decoration: none; font-size: 1rem;
+  }
+  .sticky-cta strong { font-family: var(--font-display); font-size: 1.3rem; font-weight: 600; }
+  .sticky-cta-note { font-size: .85rem; color: var(--text-muted); }
+  .sticky-cta-btn { min-height: 46px; display: inline-flex; align-items: center; padding: 0 1.3rem; border-radius: 999px; background: var(--gold-gradient); color: var(--navy-deep); font-weight: 600; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; white-space: nowrap; }
+  body:has(.sticky-cta) { padding-bottom: 78px; }
+}
+
+/* Mobile first: alvos de toque de 44px, letras pequenas legíveis, herói mais curto. */
+.card, .module, .pain-grid li { color: var(--ink); }
+.nav-short { display: none; }
+.faq summary { min-height: 48px; align-items: center; padding: .4rem 0; }
+@media (max-width: 640px) {
+  :root { --gutter: 20px; }
+  .topbar nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 .1rem; font-size: .74rem; }
+  .topbar ul { gap: 0 1.1rem; }
+  .footer-links a, .footer-links .linklike, .footer-social a { display: inline-flex; align-items: center; min-height: 44px; }
+  .footer-links { gap: 0; }
+  .eyebrow { font-size: .8rem; letter-spacing: .18em; }
+  .badge { font-size: .76rem; }
+  .hero { min-height: 0; }
+  .hero-inner { padding-top: 1.5rem; padding-bottom: 3rem; gap: 1.5rem; }
+  .hero-mirror { display: none; }
+  .topbar { position: relative; padding-top: 10px; padding-bottom: 4px; }
+  .topbar:not(.topbar-landing) { gap: .2rem; }
+  .nav-full { display: none; }
+  .nav-short { display: inline; }
+  .topbar nav a { font-size: .8rem; letter-spacing: .16em; }
+  .topbar ul { gap: 0 1.8rem; }
+  .consent-actions .btn { min-height: 44px; }
+  .page-hero { padding: 3rem 0 3rem; }
+  .section { padding: 3.5rem 0; }
+  .chips li { font-size: .9rem; }
+  .card, .module { padding: 1.3rem; }
+  .module { grid-template-columns: 2.6rem 1fr; }
+  body { font-size: 1rem; }
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .btn { transition: none; }

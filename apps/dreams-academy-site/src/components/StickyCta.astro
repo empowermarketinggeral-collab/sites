@@ -1,0 +1,9 @@
+---
+// Barra fixa no fundo do ecrã, só no telemóvel: preço + botão que leva à compra/reserva.
+interface Props { href: string; price: string; note?: string; label: string }
+const { href, price, note, label } = Astro.props;
+---
+<a class="sticky-cta" href={href}>
+  <span><strong>{price}</strong>{note && <span class="sticky-cta-note"> · {note}</span>}</span>
+  <span class="sticky-cta-btn">{label}</span>
+</a>

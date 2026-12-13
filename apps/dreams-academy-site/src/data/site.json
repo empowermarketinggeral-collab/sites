@@ -20,15 +20,18 @@
   "nav": [
     {
       "label": "Cursos",
-      "href": "/tecnicadecabelos"
+      "href": "/tecnicadecabelos",
+      "short": "Cursos"
     },
     {
       "label": "Corte com estrutura",
-      "href": "/corte-com-estrutura"
+      "href": "/corte-com-estrutura",
+      "short": "Corte"
     },
     {
       "label": "Colorimetria",
-      "href": "/colorimetria"
+      "href": "/colorimetria",
+      "short": "Colorimetria"
     }
   ],
   "links": {
