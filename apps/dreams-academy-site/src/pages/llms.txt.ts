@@ -13,7 +13,7 @@ export const GET: APIRoute = async () => {
 
 > ${site.meta.description}
 
-A Dreams Academy é uma academia portuguesa de formação para cabeleireiras e profissionais de beleza. Promessa: \"Transformamos anos de cadeira em método. E método em liberdade.\" Frase técnica: \"Diagnóstico sempre em primeiro lugar.\" Online: e-book Guia Anti-Erros (diagnóstico capilar, 27€) e masterclass Ondas que Fidelizam (95€), vendidos pela Hotmart com garantia de 15 dias. Presencial no Dreams Studio (Rua de Cervantes 587, 4050-187 Porto), em turmas de 6 a 10: Corte com estrutura (1 e 2 de fevereiro de 2027, 490€) e Colorimetria (12, 13, 19 e 20 de abril de 2027, 890€), ambos com módulo de preço e posicionamento e acesso à Ondas que Fidelizam. Reserva com sinal por MB Way ou transferência.
+A Dreams Academy é uma academia portuguesa de formação para cabeleireiras e profissionais de beleza. Promessa: \"Transformamos anos de cadeira em método. E método em liberdade.\" Frase técnica: \"Diagnóstico sempre em primeiro lugar.\" Online: e-book Guia Anti-Erros (diagnóstico capilar, 27€) e masterclass Ondas que Fidelizam (95€), vendidos pela Hotmart com garantia de 15 dias. Presencial no Dreams Studio (Rua de Cervantes 587, 4050-187 Porto), em turmas de 6 a 10: Corte com estrutura (2 e 3 de fevereiro de 2027, 490€) e Colorimetria (13, 14, 20 e 21 de abril de 2027, 890€), ambos com módulo de preço e posicionamento e acesso à Ondas que Fidelizam. Reserva com sinal por MB Way ou transferência.
 
 ## Formadoras
 
