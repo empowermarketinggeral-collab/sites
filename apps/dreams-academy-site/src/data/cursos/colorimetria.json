@@ -4,15 +4,15 @@
     "description": "Masterclass presencial de colorimetria para cabeleireiras com a Patrícia Melo, no Dreams Studio (Porto). 4 dias em abril de 2027, turma de 6 a 10. 890€."
   },
   "trainer": "patricia",
-  "startDate": "2027-04-12",
-  "endDate": "2027-04-20",
+  "startDate": "2027-04-13",
+  "endDate": "2027-04-21",
   "hero": {
     "eyebrow": "Masterclass assinatura · Presencial · Dreams Studio, Porto",
     "title": "Colorimetria",
     "subtitle": "Diagnóstico sempre em primeiro lugar.",
     "text": "Quatro dias com a Patrícia Melo para entenderes a cor antes de a misturares: ler o cabelo, escolher a fórmula com critério e chegar ao tom que prometeste à cliente.",
     "highlights": [
-      "12, 13, 19 e 20 de abril de 2027",
+      "13, 14, 20 e 21 de abril de 2027",
       "9h às 13h · 14h às 18h",
       "6 a 10 profissionais",
       "Certificado Dreams Academy"
@@ -21,7 +21,7 @@
   "details": [
     {
       "label": "Datas",
-      "value": "Segunda 12 e terça 13, segunda 19 e terça 20 de abril de 2027"
+      "value": "Terça 13 e quarta 14, terça 20 e quarta 21 de abril de 2027"
     },
     {
       "label": "Horário",
@@ -89,7 +89,7 @@
   "offer": {
     "price": "890€",
     "deposit": "250€",
-    "balanceDue": "5 de abril de 2027",
+    "balanceDue": "6 de abril de 2027",
     "includes": [
       "4 dias presenciais com a Patrícia Melo (32 horas)",
       "Módulo de preço e posicionamento com a Beatriz Melo",
@@ -105,7 +105,7 @@
     },
     {
       "q": "Os quatro dias são seguidos?",
-      "a": "Não. São duas semanas seguidas: segunda 12 e terça 13, e segunda 19 e terça 20 de abril. Pelo meio tens uma semana para aplicar no teu salão."
+      "a": "Não. São duas semanas seguidas: terça 13 e quarta 14, e terça 20 e quarta 21 de abril. Pelo meio tens uma semana para aplicar no teu salão."
     },
     {
       "q": "Como reservo o meu lugar?",
@@ -113,7 +113,7 @@
     },
     {
       "q": "Quando pago o restante?",
-      "a": "Os 640€ em falta pagam-se até 5 de abril de 2027, uma semana antes do curso, por MB Way ou transferência."
+      "a": "Os 640€ em falta pagam-se até 6 de abril de 2027, uma semana antes do curso, por MB Way ou transferência."
     },
     {
       "q": "E se depois não puder ir?",
